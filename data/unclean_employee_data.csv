@@ -1,0 +1,101 @@
+employee_id,name,age,department,salary,experience_years,city,performance_score,joining_year
+3.0,Ankit,28.0,marketing,55000.0,15.0, mumbai,1.0,2019.0
+3.0,Simran,40.0,marketing,50000000.0,7.0,Pune,2.0,2035.0
+5.0,Priya,28.0,SALES,65000.0,,Pune,,2022.0
+4.0,Arjun,28.0,marketing,65000.0,10.0,,5.0,2035.0
+5.0,Arjun,45.0,finance,75000.0,5.0,Kolkata,4.0,2035.0
+,Vikas,150.0,hr,50000000.0,3.0,Kolkata,1.0,
+8.0,Arjun,35.0,finance,45000.0,7.0,Hyderabad,8.0,2035.0
+,Sneha,150.0,Marketing,85000.0,2.0,Delhi,3.0,2022.0
+10.0,Priya,35.0,Marketing,65000.0,15.0,Delhi,3.0,
+,Ajay,30.0,marketing,75000.0,4.0,Hyderabad,1.0,2021.0
+13.0,Ajay,45.0,it,25000.0,2.0,Delhi,,2023.0
+12.0,Meena,-5.0,IT,25000.0,2.0,Kolkata,2.0,2023.0
+,Arjun,22.0,marketing,25000.0,4.0,Mumbai,4.0,
+15.0,Rohit,150.0,SALES,55000.0,1.0,Chennai,3.0,2018.0
+15.0,Rohit,40.0,Finance,75000.0,2.0,,1.0,2021.0
+18.0,Ajay,45.0,it,55000.0,7.0, mumbai,4.0,2021.0
+17.0,Ajay,40.0,sales,25000.0,3.0,,,2019.0
+,Arjun,35.0,sales,25000.0,4.0,Mumbai,,2021.0
+,Ankit,35.0,HR,35000.0,,Kolkata,3.0,2020.0
+22.0,Rahul,40.0,it,85000.0,7.0, mumbai,,2020.0
+22.0,Ankit,28.0,it,-10000.0,8.0,,8.0,2023.0
+,Amit,40.0,,75000.0,15.0,Pune,2.0,2019.0
+24.0,Vikas,25.0,sales,25000.0,2.0,,1.0,
+24.0,Simran,28.0,SALES,50000000.0,15.0,,,2035.0
+,Neha,35.0,,75000.0,7.0,,1.0,2035.0
+26.0,Ajay,25.0,marketing,85000.0,8.0,Delhi,8.0,2022.0
+27.0,Riya,,SALES,45000.0,4.0,,2.0,2021.0
+28.0,Ajay,,marketing,,,Delhi,3.0,2018.0
+29.0,Rahul,,IT,55000.0,7.0,Chennai,5.0,2023.0
+32.0,Rohit,,,25000.0,1.0,Bangalore,1.0,2020.0
+31.0,Neha,-5.0,sales,50000000.0,8.0,Delhi,5.0,2018.0
+32.0,Neha,35.0,Marketing,25000.0,7.0,Mumbai,3.0,
+,Ajay,25.0,SALES,45000.0,15.0,Delhi,1.0,2023.0
+36.0,Neha,45.0,,-10000.0,8.0,Delhi,1.0,2019.0
+,Rohit,150.0,marketing,55000.0,8.0,Bangalore,8.0,2020.0
+38.0,Amit,-5.0,,45000.0,,Delhi ,4.0,2021.0
+39.0,Neha,35.0,finance,50000000.0,, mumbai,2.0,2023.0
+,Priya,22.0,,65000.0,1.0, mumbai,5.0,2019.0
+39.0,Vikas,150.0,it,35000.0,4.0,Delhi,,2021.0
+,Vikas,28.0,IT,85000.0,15.0,Hyderabad,1.0,2022.0
+,Ajay,-5.0,sales,25000.0,4.0,Mumbai,3.0,
+43.0,Neha,30.0,Marketing,35000.0,7.0,Hyderabad,2.0,
+44.0,Meena,30.0,SALES,45000.0,2.0,Bangalore,8.0,2020.0
+46.0,Rahul,30.0,marketing,35000.0,2.0,Mumbai,,2020.0
+45.0,Simran,35.0,SALES,85000.0,3.0,Pune,3.0,2022.0
+47.0,Simran,150.0,it,50000000.0,7.0,Delhi ,,2035.0
+48.0,Amit,40.0,Marketing,65000.0,3.0,Delhi ,8.0,2022.0
+50.0,Neha,,Sales,45000.0,,Hyderabad,4.0,2035.0
+49.0,Sneha,40.0,HR,75000.0,7.0,Bangalore,2.0,
+,Nidhi,30.0,,75000.0,7.0, mumbai,8.0,2023.0
+53.0,Vikas,25.0,it,50000000.0,8.0,Bangalore,5.0,2022.0
+52.0,Amit,40.0,it,55000.0,,,1.0,2018.0
+55.0,Priya,150.0,Finance,-10000.0,,Chennai,,2020.0
+54.0,Amit,45.0,,55000.0,2.0,Delhi ,2.0,2018.0
+57.0,Neha,40.0,,35000.0,10.0, mumbai,4.0,2018.0
+56.0,Riya,,SALES,45000.0,8.0,Chennai,,2019.0
+,Rahul,22.0,HR,45000.0,10.0,Kolkata,8.0,2019.0
+,Sneha,,HR,25000.0,1.0,Pune,8.0,2019.0
+61.0,Riya,40.0,sales,85000.0,3.0,Mumbai,3.0,
+61.0,Karan,28.0,it,-10000.0,1.0,Chennai,4.0,2020.0
+63.0,Simran,-5.0,IT,55000.0,15.0,Bangalore,8.0,2018.0
+62.0,Sneha,45.0,,25000.0,2.0,Kolkata,8.0,
+63.0,Sneha,28.0,,85000.0,5.0,Chennai,5.0,2020.0
+65.0,Ajay,,Finance,45000.0,3.0,,1.0,2022.0
+65.0,Vikas,28.0,it,25000.0,1.0, mumbai,4.0,2022.0
+68.0,Riya,35.0,SALES,-10000.0,8.0,Delhi,,2019.0
+68.0,Ankit,45.0,sales,,3.0,Mumbai,8.0,
+69.0,Rohit,40.0,,65000.0,10.0,Kolkata,4.0,2021.0
+,Meena,25.0,Finance,,5.0,Delhi,3.0,2023.0
+71.0,Rohit,28.0,,50000000.0,5.0,Hyderabad,4.0,2018.0
+,Rohit,40.0,SALES,85000.0,, mumbai,1.0,2021.0
+73.0,Priya,40.0,marketing,25000.0,3.0, mumbai,2.0,2019.0
+,Karan,-5.0,,45000.0,7.0,Delhi,4.0,2022.0
+,Rohit,,Marketing,50000000.0,15.0, mumbai,1.0,2018.0
+75.0,Ankit,150.0,HR,55000.0,10.0,Kolkata,8.0,2022.0
+,Nidhi,25.0,marketing,,5.0, mumbai,5.0,2019.0
+,Rohit,,HR,75000.0,3.0,Chennai,3.0,2020.0
+78.0,Karan,,hr,45000.0,15.0,Delhi ,3.0,2021.0
+,Amit,22.0,it,,5.0,Delhi ,4.0,
+81.0,Priya,45.0,marketing,25000.0,7.0,Pune,8.0,2035.0
+,Simran,22.0,Sales,25000.0,5.0,Chennai,3.0,2035.0
+,Pooja,45.0,,45000.0,4.0,Kolkata,5.0,2023.0
+85.0,Pooja,45.0,,35000.0,10.0, mumbai,4.0,2020.0
+85.0,Arjun,-5.0,SALES,65000.0,,Hyderabad,1.0,2020.0
+85.0,Vikas,25.0,IT,65000.0,4.0,Pune,4.0,2022.0
+,Pooja,40.0,it,-10000.0,15.0,Pune,3.0,2019.0
+88.0,Amit,45.0,it,65000.0,15.0,Pune,1.0,2035.0
+89.0,Sneha,22.0,marketing,75000.0,3.0,Kolkata,,
+91.0,Arjun,,it,65000.0,2.0,,1.0,2021.0
+,Pooja,45.0,hr,25000.0,2.0,Kolkata,8.0,2023.0
+,Ankit,,HR,35000.0,5.0,Bangalore,8.0,2018.0
+,Vikas,30.0,IT,50000000.0,15.0,Chennai,2.0,2018.0
+93.0,Neha,28.0,sales,65000.0,3.0,Bangalore,2.0,2020.0
+96.0,Vikas,-5.0,HR,50000000.0,1.0,Delhi ,1.0,2020.0
+,Rohit,30.0,Marketing,45000.0,3.0,Chennai,8.0,2019.0
+97.0,Meena,35.0,Sales,25000.0,15.0,Delhi ,2.0,2020.0
+,Priya,-5.0,sales,25000.0,1.0,,2.0,2019.0
+98.0,Sneha,28.0,HR,-10000.0,15.0,Mumbai,4.0,2022.0
+99.0,Riya,,marketing,85000.0,15.0,Mumbai,2.0,2023.0
+100.0,Nidhi,35.0,IT,,2.0,Delhi ,3.0,2022.0
