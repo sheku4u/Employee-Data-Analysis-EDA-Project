@@ -127,14 +127,12 @@ Insight Generation
 Employee-EDA-Project/
 │
 ├── data/
-│   └── employee_dataset.csv
+│   └── unclean_employee_data.csv
 │
 ├── notebooks/
-│   └── employee_eda.ipynb
+│   └── emp_uncleaned.ipynb
 │
 ├── README.md
-│
-└── requirements.txt
 ▶️ How to Run
 Clone the Repository
 git clone https://github.com/yourusername/employee-eda-project.git
